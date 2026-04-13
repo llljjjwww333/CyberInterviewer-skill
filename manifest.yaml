@@ -1,0 +1,18 @@
+name: "cyber-interviewer"
+version: "0.2.0"
+author: "junwe"
+description: "A cyber interviewer skill that reviews a local resume PDF and GitHub repository, inspects Python/C++ code paths, searches recent interview experience signals, and generates a tough personalized mock interview plus an avoidance guide."
+runtime: "python"
+entry: "src/index.py"
+license: "MIT"
+categories:
+  - "development"
+  - "productivity"
+  - "search"
+tags:
+  - "interview"
+  - "resume"
+  - "github"
+  - "mock-interview"
+  - "code-review"
+min_openclaw_version: "0.1.0"
